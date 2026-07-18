@@ -1,0 +1,15 @@
+.blog .ez-archive-header,.archive .ez-archive-header,.search .ez-archive-header { background:var(--ez-color-surface); }
+.ez-post-grid { gap:clamp(1.25rem,3vw,2.5rem); }
+.ez-post-card { background:var(--ez-color-surface); color:var(--ez-color-text); box-shadow:var(--ez-shadow-soft); }
+.ez-post-card__image { display:block; overflow:hidden; aspect-ratio:16/10; background:var(--ez-color-surface-soft); }
+.ez-post-card__image img { width:100%; height:100%; object-fit:cover; transition:transform 250ms ease; }
+.ez-post-card:hover .ez-post-card__image img { transform:scale(1.025); }
+.ez-post-card__content { padding:clamp(1.35rem,3vw,2rem); }
+.ez-post-card h2 a { color:inherit; }
+.single-post .entry-content { font-size:1.06rem; }
+.single-post .entry-content>* { max-width:48rem; margin-inline:auto; }
+.single-post .entry-content>.alignwide { max-width:75rem; }
+.single-post .entry-content>.alignfull { max-width:none; }
+.widget { padding:1.25rem 0; border-bottom:1px solid var(--ez-color-border); }
+.widget-title { font-size:1.4rem; }
+@media(max-width:48rem){.ez-post-grid{grid-template-columns:1fr}}

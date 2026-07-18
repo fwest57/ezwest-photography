@@ -1,0 +1,224 @@
+.ez-service-hero {
+	position: relative;
+	display: grid;
+	min-height: min(50rem, 88vh);
+	align-items: end;
+	isolation: isolate;
+	background-color: var(--ez-color-surface);
+	background-position: center;
+	background-size: cover;
+}
+
+.ez-service-hero__overlay {
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background:
+		linear-gradient(0deg, rgba(8, 8, 9, 0.96), rgba(8, 8, 9, 0.18) 72%),
+		linear-gradient(90deg, rgba(8, 8, 9, 0.5), transparent 65%);
+}
+
+.ez-service-hero__content {
+	padding-block: 10rem 4.5rem;
+}
+
+.ez-service-hero h1 {
+	max-width: 11ch;
+	margin-bottom: 1.25rem;
+	font-size: clamp(3.25rem, 8vw, 7rem);
+	font-weight: 500;
+	letter-spacing: -0.055em;
+}
+
+.ez-service-hero__content > p:not(.ez-eyebrow) {
+	max-width: 42rem;
+	color: #ece8df;
+	font-size: 1.12rem;
+	line-height: 1.8;
+}
+
+.ez-service-hero__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.9rem;
+	margin-top: 2rem;
+}
+
+.ez-service-copy {
+	color: var(--ez-color-light-text);
+	font-size: 1.05rem;
+	line-height: 1.85;
+}
+
+.ez-service-copy > p:first-child {
+	font-size: clamp(1.3rem, 2vw, 1.75rem);
+	line-height: 1.6;
+}
+
+.ez-service-packages {
+	background: #111113;
+}
+
+.ez-service-section-heading {
+	max-width: 48rem;
+	margin-bottom: 2.5rem;
+}
+
+.ez-service-section-heading h2 {
+	margin: 0;
+	font-size: clamp(2.4rem, 5vw, 4.5rem);
+	font-weight: 500;
+	letter-spacing: -0.04em;
+}
+
+.ez-service-section-heading--dark h2 {
+	color: var(--ez-color-light-text);
+}
+
+.ez-service-package-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1.25rem;
+}
+
+.ez-service-package {
+	position: relative;
+	padding: 2rem;
+	border: 1px solid var(--ez-color-border);
+	background: #18181b;
+}
+
+.ez-service-package.is-featured {
+	border-color: var(--ez-color-accent);
+	transform: translateY(-0.5rem);
+}
+
+.ez-service-package__badge {
+	display: inline-block;
+	margin-bottom: 1rem;
+	padding: 0.35rem 0.55rem;
+	background: var(--ez-color-accent);
+	color: #151515;
+	font-size: 0.65rem;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.ez-service-package h3 {
+	margin-bottom: 1.25rem;
+	font-size: 2rem;
+}
+
+.ez-service-package ul {
+	margin: 0 0 1.5rem;
+	padding-left: 1.2rem;
+	color: var(--ez-color-text-muted);
+}
+
+.ez-service-package li + li {
+	margin-top: 0.65rem;
+}
+
+.ez-service-package a {
+	font-size: 0.75rem;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+
+.ez-service-portfolio-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1rem;
+}
+
+.ez-service-project a {
+	position: relative;
+	display: block;
+	overflow: hidden;
+	aspect-ratio: 4 / 5;
+	background: #d8d2c7;
+}
+
+.ez-service-project img,
+.ez-service-project__placeholder {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 260ms ease;
+}
+
+.ez-service-project__placeholder {
+	background:
+		linear-gradient(135deg, rgba(201, 162, 39, 0.22), transparent),
+		#d8d2c7;
+}
+
+.ez-service-project span {
+	position: absolute;
+	inset: auto 0 0;
+	padding: 1.5rem;
+	background: linear-gradient(0deg, rgba(0, 0, 0, 0.9), transparent);
+	color: #ffffff;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 1.5rem;
+}
+
+.ez-service-project:hover img {
+	transform: scale(1.035);
+}
+
+.ez-service-portfolio-link {
+	margin-top: 2rem;
+	text-align: center;
+}
+
+.ez-service-cta {
+	padding-block: clamp(4.5rem, 8vw, 7rem);
+	background:
+		linear-gradient(135deg, rgba(201, 162, 39, 0.18), transparent 55%),
+		#0a0a0b;
+	text-align: center;
+}
+
+.ez-service-cta h2 {
+	max-width: 13ch;
+	margin: 0 auto 2rem;
+	font-size: clamp(2.5rem, 6vw, 5rem);
+	font-weight: 500;
+	letter-spacing: -0.045em;
+}
+
+@media (max-width: 64rem) {
+	.ez-service-package-grid,
+	.ez-service-portfolio-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.ez-service-package:last-child {
+		grid-column: 1 / -1;
+	}
+}
+
+@media (max-width: 48rem) {
+	.ez-service-package-grid,
+	.ez-service-portfolio-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.ez-service-package.is-featured {
+		transform: none;
+	}
+
+	.ez-service-package:last-child {
+		grid-column: auto;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ez-service-project img {
+		transition: none;
+	}
+}

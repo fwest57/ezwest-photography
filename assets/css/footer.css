@@ -1,0 +1,29 @@
+.ez-site-footer{background:#09090a;color:#fff}.ez-site-footer__grid{display:grid;grid-template-columns:1.5fr .75fr .75fr;gap:clamp(2rem,6vw,6rem);padding-block:clamp(4rem,7vw,6.5rem)}
+.ez-site-footer h2{max-width:12ch;margin:0 0 1.25rem;font-size:clamp(2rem,4vw,3.75rem);font-weight:500;letter-spacing:-.04em;line-height:1.05}
+.ez-site-footer h3{margin:0 0 1rem;color:#e4c866;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.ez-footer-links{margin:0;padding:0;list-style:none}.ez-footer-links li+li{margin-top:.75rem}.ez-footer-links a{color:#d9d5cc;text-decoration:none}.ez-footer-links a:hover{color:#e4c866}
+.ez-site-footer__bottom{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1.5rem;border-top:1px solid rgba(255,255,255,.1);color:#8f8b84;font-size:.82rem}
+.ez-back-to-top{border:0;background:transparent;color:#e4c866;font-weight:700;text-transform:uppercase}
+@media(max-width:48rem){.ez-site-footer__grid{grid-template-columns:1fr}.ez-site-footer__bottom{align-items:flex-start;flex-direction:column}}
+
+
+.ezwest-social-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem 1rem;
+	margin-top: 1.25rem;
+}
+
+.ezwest-social-links a {
+	color: inherit;
+	font-size: 0.75rem;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+
+.ezwest-social-links a:hover,
+.ezwest-social-links a:focus-visible {
+	color: var(--ez-color-accent-light);
+}

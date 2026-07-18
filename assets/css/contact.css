@@ -1,0 +1,246 @@
+.ez-contact-hero {
+	padding-block: clamp(8rem, 14vw, 12rem) clamp(4rem, 8vw, 7rem);
+	background:
+		linear-gradient(135deg, rgba(201, 162, 39, 0.16), transparent 50%),
+		#0b0b0c;
+}
+
+.ez-contact-hero__grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.2fr) minmax(18rem, 0.8fr);
+	align-items: end;
+	gap: 3rem;
+}
+
+.ez-contact-hero h1 {
+	max-width: 10ch;
+	margin-bottom: 0;
+	font-size: clamp(3.25rem, 8vw, 7rem);
+	font-weight: 500;
+	letter-spacing: -0.055em;
+}
+
+.ez-contact-hero__copy {
+	color: var(--ez-color-text-muted);
+	font-size: 1.1rem;
+	line-height: 1.8;
+}
+
+.ez-contact-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1.55fr) minmax(18rem, 0.75fr);
+	gap: clamp(2rem, 6vw, 5rem);
+	align-items: start;
+	color: var(--ez-color-light-text);
+}
+
+.ez-contact-form-wrap {
+	padding: clamp(1.5rem, 4vw, 3rem);
+	background: #ffffff;
+	box-shadow: var(--ez-shadow-soft);
+}
+
+.ez-inquiry-form label {
+	display: block;
+	margin-bottom: 0.45rem;
+	font-size: 0.82rem;
+	font-weight: 800;
+	letter-spacing: 0.04em;
+}
+
+.ez-inquiry-form input,
+.ez-inquiry-form textarea,
+.ez-inquiry-form select {
+	border-color: rgba(21, 21, 21, 0.18);
+	background: #f7f4ee;
+	color: var(--ez-color-light-text);
+}
+
+.ez-form-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0 1rem;
+}
+
+.ez-form-consent label {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.65rem;
+	font-weight: 500;
+	letter-spacing: 0;
+}
+
+.ez-form-consent input {
+	width: auto;
+	margin-top: 0.25rem;
+}
+
+.ez-honeypot {
+	position: absolute;
+	left: -9999px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.ez-form-notice {
+	margin-bottom: 1.5rem;
+	padding: 1rem 1.1rem;
+	border-left: 4px solid;
+	font-weight: 700;
+}
+
+.ez-form-notice--success {
+	border-color: #4f7b49;
+	background: #eef7ec;
+	color: #274b23;
+}
+
+.ez-form-notice--error {
+	border-color: #a43d39;
+	background: #fff0ef;
+	color: #762521;
+}
+
+.ez-contact-sidebar {
+	display: grid;
+	gap: 1.25rem;
+}
+
+.ez-contact-panel {
+	padding: 1.75rem;
+	background: #ebe5d9;
+}
+
+.ez-contact-panel h2 {
+	font-size: 1.75rem;
+}
+
+.ez-contact-panel p:last-child {
+	margin-bottom: 0;
+	color: #59544b;
+}
+
+.ez-process-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	counter-reset: steps;
+}
+
+.ez-process-list li {
+	position: relative;
+	padding: 0 0 1.5rem 3rem;
+	counter-increment: steps;
+}
+
+.ez-process-list li:last-child {
+	padding-bottom: 0;
+}
+
+.ez-process-list li::before {
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: grid;
+	width: 2rem;
+	height: 2rem;
+	place-items: center;
+	border: 1px solid var(--ez-color-accent);
+	border-radius: 50%;
+	content: counter(steps);
+	font-size: 0.75rem;
+	font-weight: 800;
+}
+
+.ez-process-list strong,
+.ez-process-list span {
+	display: block;
+}
+
+.ez-process-list span {
+	margin-top: 0.3rem;
+	color: #625d54;
+	font-size: 0.92rem;
+	line-height: 1.6;
+}
+
+.ez-testimonials {
+	background: #111113;
+}
+
+.ez-testimonials__header {
+	max-width: 55rem;
+	margin-bottom: 2.5rem;
+}
+
+.ez-testimonials__header h2 {
+	margin-bottom: 0;
+	font-size: clamp(2.5rem, 5vw, 4.75rem);
+	font-weight: 500;
+	letter-spacing: -0.04em;
+}
+
+.ez-testimonials__grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1.25rem;
+}
+
+.ez-testimonials blockquote {
+	margin: 0;
+	padding: 1.75rem;
+	border-left: 0;
+	background: #1a1a1d;
+}
+
+.ez-testimonials blockquote p {
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 1.25rem;
+	line-height: 1.55;
+}
+
+.ez-testimonials cite {
+	color: var(--ez-color-accent-light);
+	font-size: 0.72rem;
+	font-style: normal;
+	font-weight: 800;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+}
+
+@media (max-width: 64rem) {
+	.ez-contact-hero__grid,
+	.ez-contact-layout {
+		grid-template-columns: 1fr;
+	}
+
+	.ez-testimonials__grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.ez-testimonials blockquote:last-child {
+		grid-column: 1 / -1;
+	}
+}
+
+@media (max-width: 42rem) {
+	.ez-form-grid,
+	.ez-testimonials__grid {
+		grid-template-columns: 1fr;
+	}
+
+	.ez-testimonials blockquote:last-child {
+		grid-column: auto;
+	}
+}
+
+
+.ez-contact-details a {
+	color: #5f4e12;
+	font-weight: 700;
+}
+
+.ez-testimonials blockquote div > *:last-child {
+	margin-bottom: 0;
+}
